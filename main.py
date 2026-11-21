@@ -37,6 +37,10 @@ features = pd.DataFrame(dtc.feature_importances_, index= X.columns)
 
 print(features.head(7))
 
+from sklearn.metrics import confusion_matrix
+
+print(confusion_matrix(y_test, y_pred))
+
 
 
 user_input = {
