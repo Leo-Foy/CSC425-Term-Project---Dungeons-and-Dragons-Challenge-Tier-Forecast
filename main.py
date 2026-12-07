@@ -43,24 +43,6 @@ print(confusion_matrix(y_test, y_pred))
 
 
 
-user_input = {
-    "hp_max": 150,
-    "stat_block_json.ability_scores.cha": 18,
-    "stat_block_json.ability_scores.con": 16,
-    "stat_block_json.ability_scores.dex": 13,
-    "stat_block_json.ability_scores.int": 20,
-    "stat_block_json.ability_scores.str": 11,
-    "stat_block_json.ability_scores.wis": 12
-}
-
-df = pd.DataFrame([user_input])
-
-y_pred = dtc.predict(df)
-
-print(y_pred[0])
-
-
-
 
 
 
